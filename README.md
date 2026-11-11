@@ -1,3 +1,5 @@
+Relise 4 partes https://github.com/xyvenqorix/PortYuGiOh/releases/tag/Yu-Gi-OH.Forbidden.MemoriesX
+
 # YU-GI-OH! FORBIDDEN MEMORIES - PC PORT
 **Edición Oficial en Español**
 
