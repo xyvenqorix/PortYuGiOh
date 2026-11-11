@@ -1,5 +1,6 @@
 Relise 4 partes https://github.com/xyvenqorix/PortYuGiOh/releases/tag/Yu-Gi-OH.Forbidden.MemoriesX
-#si les sale algun aviso del antivirus delen mas informacion y ejecutar de todas formas ya que la mayoria de port los suele detectar como virus ya que viene siendo como emulacion
+
+# si les sale algun aviso del antivirus delen mas informacion y ejecutar de todas formas ya que la mayoria de port los suele detectar como virus ya que viene siendo como emulacion
 
 
 # YU-GI-OH! FORBIDDEN MEMORIES - PC PORT
